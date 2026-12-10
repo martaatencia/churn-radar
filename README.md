@@ -273,7 +273,6 @@ The model selection is provisional and requires independent validation before pr
 
 ## Limitations
 
-- **Synthetic dataset:** The data may not fully represent real-world B2B SaaS customer behaviour.
 - **Class imbalance:** Only 82 eligible subscriptions churned during the prediction window, with 16 included in the test dataset.
 - **Single prediction window:** Model performance across different periods remains unverified.
 - **Account-level features:** Customer behaviour cannot always be attributed to individual subscriptions.
@@ -285,17 +284,20 @@ The model selection is provisional and requires independent validation before pr
 
 ## Business Recommendations and Next Steps
 
-1. **Introduce proactive churn monitoring.** Use model predictions to identify subscriptions requiring additional attention before churn occurs.
+1. **Improve data quality and availability.** Collect more subscription-level data, improve customer feedback collection and track changes in MRR, seat counts and customer behaviour over time.
 
-2. **Monitor changes in customer engagement.** Declining product usage could trigger customer health checks, product training or discussions about customer needs.
+2. **Improve model reliability.** Train the model using more historical data and churn events, validate performance across different time periods and explore classification thresholds that balance churn detection with the operational cost of false alerts.
 
-3. **Develop targeted retention strategies.** Investigate the higher churn rates observed among Starter subscriptions and identify opportunities to improve onboarding, adoption and customer engagement.
+3. **Launch Churn Radar.** Introduce the new functionality to give Customer Success Managers visibility into at-risk subscriptions and enable proactive customer outreach.
 
-4. **Prioritise retention opportunities by customer value.** Combine churn risk scores with recurring revenue and estimated CLTV to support Customer Success prioritisation.
+4. **Monitor changes in customer engagement.** Declining product usage could trigger customer health checks, product training or discussions about customer needs.
 
-5. **Improve model reliability.** Incorporate multiple historical prediction windows, validate performance on unseen periods and explore classification thresholds that balance churn recall with the operational cost of incorrect alerts.
+5. **Develop targeted retention strategies.** Investigate the higher churn rates observed among Starter subscriptions and identify opportunities to improve onboarding, adoption and customer engagement.
 
-6. **Measure the business impact.** Monitor customer retention, recurring revenue retained, intervention costs and CLTV to evaluate the effectiveness of proactive retention strategies.
+6. **Prioritise retention opportunities by customer value.** Combine churn risk scores with recurring revenue and estimated CLTV to support Customer Success prioritisation.
+
+7. **Measure the business impact.** Monitor customer retention, recurring revenue retained, intervention costs and CLTV to evaluate the effectiveness of proactive retention strategies.
+
 
 ## Presentation
 
@@ -342,8 +344,6 @@ churn-radar/
    - `churn_analysis.ipynb`
    - `model_preparation.ipynb`
    - `model_training.ipynb`
-  
-**Note:** `data_preparation.ipynb` documents the initial exploration of renewal opportunities before the project shifted to churn prediction. It is included for context and is not required to reproduce the final analysis.
 
 5. Review the exploratory analysis, classification reports, confusion matrices, model coefficients and precision-recall curves.
 
