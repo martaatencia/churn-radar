@@ -342,6 +342,8 @@ churn-radar/
    - `churn_analysis.ipynb`
    - `model_preparation.ipynb`
    - `model_training.ipynb`
+  
+**Note:** `data_preparation.ipynb` documents the initial exploration of renewal opportunities before the project shifted to churn prediction. It is included for context and is not required to reproduce the final analysis.
 
 5. Review the exploratory analysis, classification reports, confusion matrices, model coefficients and precision-recall curves.
 
